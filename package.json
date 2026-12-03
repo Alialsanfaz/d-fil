@@ -1,0 +1,17 @@
+{
+  "name": "d-fil-landing",
+  "version": "2.0.0",
+  "private": true,
+  "description": "D-FIL air filters landing page",
+  "scripts": {
+    "bundle": "esbuild src/main.js src/scene.js --bundle --minify --format=iife --target=es2020 --outdir=assets",
+    "build": "npm run bundle && node scripts/dist.mjs",
+    "deploy": "npm run build && npx wrangler@4 deploy"
+  },
+  "dependencies": {
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

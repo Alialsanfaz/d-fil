@@ -1,0 +1,8 @@
+// Cloudflare Workers deploy: a static site, no Worker code, served from dist/
+{
+  "name": "d-fil",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist"
+  }
+}

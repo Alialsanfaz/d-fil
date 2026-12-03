@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>D-FIL | فلاتر هواء للمهام الشاقة</title>
+  <meta name="description" content="فلاتر هواء للشاحنات ومعدات البناء والآلات الزراعية والمحركات الصناعية، مصممة لإطالة عمر المحرك وتقليل فترات التوقف.">
+  <meta name="theme-color" content="#050505">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="D-FIL | فلاتر هواء للمهام الشاقة">
+  <meta property="og:description" content="ترشيح قوي. حماية قصوى. مصمم للعمل الشاق.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "D-FIL",
+    "url": "https://d-fil.netlify.app",
+    "logo": "https://d-fil.netlify.app/assets/logo.svg",
+    "description": "فلاتر هواء للشاحنات ومعدات البناء والآلات الزراعية والمحركات الصناعية، صُنعت في مصر.",
+    "address": { "@type": "PostalAddress", "addressLocality": "ديرة، دبي", "addressCountry": "AE" },
+    "contactPoint": { "@type": "ContactPoint", "telephone": "+971524337455", "contactType": "customer service", "availableLanguage": "ar" }
+  }
+  </script>
+  <link rel="stylesheet" href="assets/app.css">
+  <link rel="preload" href="assets/scene.js" as="script">
+  <script>document.documentElement.classList.add('js');history.scrollRestoration='manual';if(location.hash)history.replaceState(null,'',location.pathname+location.search)</script>
+</head>
+<body>
+  <div class="loader" id="loader" aria-hidden="true">
+    <img class="loader__logo" src="assets/logo-reverse.svg" alt="" width="250" height="64">
+    <div class="loader__foot">
+      <span>D-FIL</span>
+      <span class="loader__count" id="loaderCount">000</span>
+      <i id="loaderLine"></i>
+    </div>
+  </div>
+
+  <canvas id="gl" aria-hidden="true"></canvas>
+
+  <header class="top" id="top">
+    <a class="top__logo" href="#home" aria-label="D-FIL">
+      <img class="logo-rev" src="assets/logo-reverse.svg" alt="D-FIL" width="125" height="32">
+      <img class="logo-std" src="assets/logo.svg" alt="" width="125" height="32">
+    </a>
+    <nav class="top__nav" id="nav" aria-label="القائمة الرئيسية">
+      <a href="#home">الرئيسية</a>
+      <a href="#about">من نحن</a>
+      <a href="#why">لماذا D-FIL</a>
+      <a href="#products">المنتجات</a>
+      <a href="#uses">الاستخدام والتوافق</a>
+      <a href="#values">قيمنا</a>
+      <a href="#dealers">الوكلاء</a>
+      <a href="#contact">تواصل معنا</a>
+    </nav>
+    <a class="pill pill--sm top__cta" href="#contact">تواصل معنا <svg class="arw" viewBox="0 0 12 12" aria-hidden="true"><path d="M10 10 2 2M2 9V2h7"/></svg></a>
+    <span class="top__progress" aria-hidden="true"><i id="progress"></i></span>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <p class="label">فلاتر هواء للشاحنات — أداء تثق به</p>
+      <h1>
+        <span class="ln"><span>ترشيح قوي.</span></span>
+        <span class="ln"><span>حماية قصوى.</span></span>
+        <span class="ln"><span class="thin">للعمل الشاق.</span></span>
+      </h1>
+      <div class="hero__foot">
+        <p>نصمم ونصنّع فلاتر هواء للشاحنات ومعدات البناء والآلات الزراعية والمحركات الصناعية.</p>
+        <div class="hero__cta">
+          <a class="pill pill--solid" href="#products">استعرض المنتجات <svg class="arw" viewBox="0 0 12 12" aria-hidden="true"><path d="M10 10 2 2M2 9V2h7"/></svg></a>
+        </div>
+      </div>
+      <p class="label hero__hint">مرّر لتركيب الفلتر</p>
+    </section>
+
+    <section class="about" id="about">
+      <p class="label">01 — من نحن</p>
+      <p class="about__lead" data-in data-split>نجمع بين التصنيع والتسويق ودعم العملاء لنلبي كل احتياجات ترشيح الهواء. فلاترنا مصممة لإطالة عمر المحرك، وتقليل فترات التوقف، وتقديم أفضل أداء في أقسى الظروف.</p>
+      <dl class="stats">
+        <div data-in><dt dir="ltr" data-count="99.9" data-suffix="%">99.9%</dt><dd>نسبة احتجاز الجزيئات الضارة، حتى هذا الحد</dd></div>
+        <div data-in><dt data-count="4">4</dt><dd>قطاعات: النقل، والبناء، والتعدين، والزراعة</dd></div>
+        <div data-in><dt data-count="4">4</dt><dd>فئات من منتجات الترشيح</dd></div>
+      </dl>
+    </section>
+
+    <section class="why" id="why">
+      <p class="label">02 — لماذا D-FIL</p>
+      <h2 data-in data-split>أربعة أسباب<br>لتثق بالفلتر.</h2>
+      <p class="label why__hint">مرّر لترى كل سبب في الفلتر</p>
+      <ol class="why__list" id="whyList">
+        <li tabindex="0" data-in><span>01</span><h3>كفاءة الترشيح</h3><p>يحتجز حتى 99.9% من الجزيئات الضارة، بقدرة عالية على الاحتفاظ بالغبار.</p></li>
+        <li tabindex="0" data-in><span>02</span><h3>التحمل</h3><p>يقاوم الاهتزاز والرطوبة ودرجات الحرارة القصوى.</p></li>
+        <li tabindex="0" data-in><span>03</span><h3>التوافق مع المعدات الأصلية</h3><p>مصمم ليناسب مجموعة واسعة من علامات المعدات.</p></li>
+        <li tabindex="0" data-in><span>04</span><h3>الالتزام بالمعايير</h3><p>يُصنَّع وفق نظام إدارة جودة حاصل على شهادة ISO 9001:2015.</p></li>
+      </ol>
+    </section>
+
+    <div class="paper" data-curtain>
+      <section class="products" id="products">
+        <div class="products__stage">
+          <header class="products__head">
+            <p class="label">03 — المنتجات</p>
+            <h2 data-in data-split>منتجاتنا</h2>
+            <p class="label products__swipe">اسحب لرؤية المزيد</p>
+          </header>
+          <div class="products__rail">
+            <div class="track" id="track">
+              <article class="card" data-in>
+                <figure class="card__img"><img src="assets/products/pair.webp" alt="فلتر هواء كبير + صغير من D-FIL" width="800" height="800" loading="lazy"><figcaption class="card__part" dir="ltr">2996155</figcaption></figure>
+                <div class="card__body">
+                  <p class="card__n">01</p>
+                  <h3>فلتر هواء كبير + صغير</h3>
+                  <button class="card__cta" type="button" data-wa="مرحبًا، أود الاستفسار عن فلتر هواء كبير + صغير (رقم القطعة 2996155)">استفسر عبر واتساب <span class="card__go"><svg class="arw" viewBox="0 0 12 12" aria-hidden="true"><path d="M10 10 2 2M2 9V2h7"/></svg></span></button>
+                </div>
+              </article>
+              <article class="card" data-in>
+                <figure class="card__img"><img src="assets/products/daght.webp" alt="فلتر هواء ضغط من D-FIL" width="800" height="800" loading="lazy"><figcaption class="card__part" dir="ltr">2996126</figcaption></figure>
+                <div class="card__body">
+                  <p class="card__n">02</p>
+                  <h3>فلتر هواء ضغط</h3>
+                  <button class="card__cta" type="button" data-wa="مرحبًا، أود الاستفسار عن فلتر هواء ضغط (رقم القطعة 2996126)">استفسر عبر واتساب <span class="card__go"><svg class="arw" viewBox="0 0 12 12" aria-hidden="true"><path d="M10 10 2 2M2 9V2h7"/></svg></span></button>
+                </div>
+              </article>
+              <article class="card" data-in>
+                <figure class="card__img"><img src="assets/products/cursor11.webp" alt="فلتر هواء كورسر 11 من D-FIL" width="800" height="800" loading="lazy"><figcaption class="card__part" dir="ltr">5801400571</figcaption></figure>
+                <div class="card__body">
+                  <p class="card__n">03</p>
+                  <h3>فلتر هواء كورسر 11</h3>
+                  <button class="card__cta" type="button" data-wa="مرحبًا، أود الاستفسار عن فلتر هواء كورسر 11 (رقم القطعة 5801400571)">استفسر عبر واتساب <span class="card__go"><svg class="arw" viewBox="0 0 12 12" aria-hidden="true"><path d="M10 10 2 2M2 9V2h7"/></svg></span></button>
+                </div>
+              </article>
+              <article class="card" data-in>
+                <figure class="card__img"><img src="assets/products/astra.webp" alt="فلتر أسترا الطويل من D-FIL" width="800" height="800" loading="lazy"><figcaption class="card__part" dir="ltr">84069017</figcaption></figure>
+                <div class="card__body">
+                  <p class="card__n">04</p>
+                  <h3>فلتر أسترا الطويل</h3>
+                  <button class="card__cta" type="button" data-wa="مرحبًا، أود الاستفسار عن فلتر أسترا الطويل (رقم القطعة 84069017)">استفسر عبر واتساب <span class="card__go"><svg class="arw" viewBox="0 0 12 12" aria-hidden="true"><path d="M10 10 2 2M2 9V2h7"/></svg></span></button>
+                </div>
+              </article>
+              <article class="card" data-in>
+                <figure class="card__img"><img src="assets/products/shacman.webp" alt="فلتر شاكمان من D-FIL" width="800" height="800" loading="lazy"><figcaption class="card__part" dir="ltr">SHACMAN</figcaption></figure>
+                <div class="card__body">
+                  <p class="card__n">05</p>
+                  <h3>فلتر شاكمان</h3>
+                  <button class="card__cta" type="button" data-wa="مرحبًا، أود الاستفسار عن فلتر شاكمان (SHACMAN)">استفسر عبر واتساب <span class="card__go"><svg class="arw" viewBox="0 0 12 12" aria-hidden="true"><path d="M10 10 2 2M2 9V2h7"/></svg></span></button>
+                </div>
+              </article>
+              <article class="card" data-in>
+                <figure class="card__img"><img src="assets/products/aqraban.webp" alt="فلتر عقربان من D-FIL" width="800" height="800" loading="lazy"><figcaption class="card__part" dir="ltr">2996156</figcaption></figure>
+                <div class="card__body">
+                  <p class="card__n">06</p>
+                  <h3>فلتر عقربان</h3>
+                  <button class="card__cta" type="button" data-wa="مرحبًا، أود الاستفسار عن فلتر عقربان (رقم القطعة 2996156)">استفسر عبر واتساب <span class="card__go"><svg class="arw" viewBox="0 0 12 12" aria-hidden="true"><path d="M10 10 2 2M2 9V2h7"/></svg></span></button>
+                </div>
+              </article>
+              <article class="card" data-in>
+                <figure class="card__img"><img src="assets/products/turbo.webp" alt="فلتر توربو من D-FIL" width="800" height="800" loading="lazy"><figcaption class="card__part" dir="ltr">2996154</figcaption></figure>
+                <div class="card__body">
+                  <p class="card__n">07</p>
+                  <h3>فلتر توربو</h3>
+                  <button class="card__cta" type="button" data-wa="مرحبًا، أود الاستفسار عن فلتر توربو (رقم القطعة 2996154)">استفسر عبر واتساب <span class="card__go"><svg class="arw" viewBox="0 0 12 12" aria-hidden="true"><path d="M10 10 2 2M2 9V2h7"/></svg></span></button>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="uses" id="uses">
+        <div class="uses__stage">
+          <header class="uses__head">
+            <p class="label">04 — الاستخدام والتوافق</p>
+            <h2 data-in data-split>أين تعمل فلاترنا</h2>
+          </header>
+          <div class="hub" id="hub">
+            <svg class="hub__lines" id="hubLines" aria-hidden="true"></svg>
+            <div class="hub__core"><canvas id="mini3d" aria-hidden="true"></canvas></div>
+            <ol class="hub__nodes">
+            <li><span class="hub__dot" aria-hidden="true"></span><span class="hub__n">01</span><h3>الشاحنات الثقيلة والحافلات</h3></li>
+            <li><span class="hub__dot" aria-hidden="true"></span><span class="hub__n">02</span><h3>معدات البناء</h3></li>
+            <li><span class="hub__dot" aria-hidden="true"></span><span class="hub__n">03</span><h3>الجرارات والحصادات الزراعية</h3></li>
+            <li><span class="hub__dot" aria-hidden="true"></span><span class="hub__n">04</span><h3>التعدين والمحركات الصناعية</h3></li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <section class="values" id="values">
+        <p class="label">05 — قيمنا</p>
+        <h2 data-in data-split>ما يحركنا</h2>
+        <ul class="values__grid">
+          <li data-in><div class="vcard vcard--ink">
+            <svg class="vicon" viewBox="0 0 96 96" aria-hidden="true"><circle cx="48" cy="48" r="38"/><circle cx="48" cy="48" r="14"/><path d="M48 2v20M48 74v20M2 48h20M74 48h20"/></svg>
+            <h3>الابتكار</h3><p>نطوّر باستمرار فلاتر تواكب متطلبات المحركات المتغيرة.</p>
+          </div></li>
+          <li data-in><div class="vcard vcard--red">
+            <svg class="vicon" viewBox="0 0 96 96" aria-hidden="true"><path d="M48 6 84 18v30c0 22-15 34-36 42C27 82 12 70 12 48V18Z"/><path d="m32 48 12 12 22-24"/></svg>
+            <h3>الجودة</h3><p>كل منتج يُصنَّع وفق أعلى المعايير الدولية، ويُختبر بدقة مقارنة بمنتجات المصنع الأصلي.</p>
+          </div></li>
+          <li data-in><div class="vcard vcard--gold">
+            <svg class="vicon" viewBox="0 0 96 96" aria-hidden="true"><circle cx="34" cy="32" r="16"/><circle cx="68" cy="38" r="12"/><path d="M6 84c0-18 12-28 28-28s28 10 28 28"/><path d="M68 56c14 0 22 9 22 24"/></svg>
+            <h3>التركيز على العميل</h3><p>حلول مصممة حسب الحاجة لتُبقي أعمالك في حركة.</p>
+          </div></li>
+          <li data-in><div class="vcard vcard--line">
+            <svg class="vicon" viewBox="0 0 96 96" aria-hidden="true"><circle cx="48" cy="48" r="42"/><ellipse cx="48" cy="48" rx="18" ry="42"/><path d="M8 34h80M8 62h80"/></svg>
+            <h3>الانتشار العالمي</h3><p>نخدم عملاء في أفريقيا والشرق الأوسط وأوروبا.</p>
+          </div></li>
+        </ul>
+        <div class="certs">
+          <p class="label" data-in>الشهادات والاعتمادات</p>
+          <ul class="certs__list">
+            <li data-in>
+              <span class="seal" aria-hidden="true"><b>ISO</b><small>9001:2015</small></span>
+              <div><h3 dir="ltr">ISO 9001:2015</h3><p>شهادة نظام إدارة الجودة.</p></div>
+            </li>
+            <li data-in>
+              <span class="seal" aria-hidden="true"><b>EGAC</b><small>CAD 12203</small></span>
+              <div><h3>اعتماد EGAC</h3><p>الشهادة صادرة تحت اعتماد المجلس الوطني للاعتماد في مصر، رقم <span dir="ltr">CAD 12203</span>.</p></div>
+            </li>
+            <li data-in>
+              <span class="seal" aria-hidden="true"><b>IAF</b><small>MLA</small></span>
+              <div><h3>اعتراف دولي</h3><p>الاعتماد معترف به دوليًا ضمن اتفاقية الاعتراف المتعدد للمنتدى الدولي للاعتماد IAF.</p></div>
+            </li>
+          </ul>
+        </div>
+        <div class="mission" data-in>
+          <div class="mission__item">
+            <span class="mission__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5Z"/></svg></span>
+            <p class="label">مهمتنا</p>
+            <p class="mission__text" data-words data-key="متميزة|والابتكار">نقدم خدمة متميزة من خلال العمل الجماعي والمسؤولية والابتكار، وهو ما ينعكس على جودة نتائجنا.</p>
+          </div>
+          <div class="mission__item">
+            <span class="mission__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2"/></svg></span>
+            <p class="label">هدفنا</p>
+            <p class="mission__text" data-words data-key="أداء|الدعم|الفني">تحسين أداء معداتك وشاحناتك الثقيلة، وتقديم الدعم الفني لاستراتيجية عمل ناجحة.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="dealers" id="dealers">
+        <p class="label">06 — الوكلاء</p>
+        <h2 data-in data-split>أين تجد منتجاتنا</h2>
+        <ol class="route" data-in>
+          <li>
+            <span class="route__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 21V10l5 3.5V10l5 3.5V6h4v15Z"/><path d="M17 6V3h3v18M2 21h20"/></svg></span>
+            <small class="route__n">01</small><strong>مصر</strong><small>بلد التصنيع</small>
+          </li>
+          <li>
+            <span class="route__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 21V4h9v17M14 9h5v12M2 21h20"/><path d="M8 7.5h3M8 11h3M8 14.5h3"/></svg></span>
+            <small class="route__n">02</small><strong>الإمارات</strong><small>مكتب دبي</small>
+          </li>
+          <li>
+            <span class="route__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 10v11h16V10M2.5 10 5 4h14l2.5 6Z"/><path d="M10 21v-6h4v6"/></svg></span>
+            <small class="route__n">03</small><strong>ليبيا</strong><small>الوكيل الحصري</small>
+          </li>
+          <li class="route__pulse" aria-hidden="true"></li>
+        </ol>
+        <div class="dealers__grid">
+          <article class="dealer dealer--exclusive" data-in>
+            <span class="dealer__code" aria-hidden="true">LY</span>
+            <p class="dealer__tag">الوكيل الحصري في ليبيا</p>
+            <h3>شركة قصيبات</h3>
+            <ul class="branches">
+              <li>
+                <div>
+                  <strong>بنغازي</strong>
+                  <span><svg class="pin" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 15s5-4.6 5-8.5A5 5 0 0 0 3 6.5C3 10.4 8 15 8 15Z"/><circle cx="8" cy="6.5" r="1.8"/></svg>قنفودة — بجوار الحظيرة الجمركية</span>
+                </div>
+                <a class="pill pill--sm pill--gold" href="https://wa.me/218917853040?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%81%D9%84%D8%A7%D8%AA%D8%B1%20D-FIL." target="_blank" rel="noopener">واتساب <span dir="ltr">+218 91 785 3040</span></a>
+              </li>
+              <li>
+                <div>
+                  <strong>طرابلس</strong>
+                  <span><svg class="pin" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 15s5-4.6 5-8.5A5 5 0 0 0 3 6.5C3 10.4 8 15 8 15Z"/><circle cx="8" cy="6.5" r="1.8"/></svg>الفلاح — بجوار المدينة الرياضية</span>
+                </div>
+                <a class="pill pill--sm pill--gold" href="https://wa.me/218910562673?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%81%D9%84%D8%A7%D8%AA%D8%B1%20D-FIL." target="_blank" rel="noopener">واتساب <span dir="ltr">+218 91 056 2673</span></a>
+              </li>
+            </ul>
+          </article>
+          <article class="dealer dealer--office" data-in>
+            <span class="dealer__code" aria-hidden="true">AE</span>
+            <p class="dealer__tag dealer__tag--line">الإمارات العربية المتحدة</p>
+            <h3>دبي — ديرة</h3>
+            <p>لأي استفسار عن المنتجات أو الأسعار أو التوزيع في بلدك، تواصل معنا مباشرة عبر واتساب.</p>
+            <a class="pill pill--sm pill--ink" data-wa="مرحبًا، أود الاستفسار عن فلاتر D-FIL." target="_blank" rel="noopener">واتساب <span dir="ltr">+971 52 433 7455</span></a>
+          </article>
+        </div>
+      </section>
+    </div>
+
+    <section class="contact" id="contact" data-curtain>
+      <header class="contact__head">
+        <p class="label">07 — تواصل معنا</p>
+        <h2 data-in data-split>لنتعاون.</h2>
+        <p class="contact__sub" data-in>فريقنا جاهز دائمًا لمساعدتك. تواصل معنا مباشرة، أو أرسل طلبك وسنرد عليك.</p>
+      </header>
+      <div class="contact__grid">
+        <div class="contact__info" data-in>
+          <a class="cwa" data-wa="مرحبًا، أود الاستفسار عن فلاتر D-FIL." target="_blank" rel="noopener">
+            <span class="cwa__icon" aria-hidden="true"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.200 19.600L3 29l6.600-1.700A13 13 0 1 0 16 3Zm0 23.600c-2 0-4-.6-5.700-1.600l-.4-.2-3.900 1 1-3.800-.3-.4A10.600 10.600 0 1 1 16 26.600Zm5.800-7.900c-.3-.2-1.900-.9-2.200-1s-.5-.2-.7.200-.8 1-1 1.200-.4.200-.7.100a8.700 8.700 0 0 1-2.600-1.600 9.700 9.700 0 0 1-1.800-2.200c-.2-.3 0-.5.100-.7l.5-.6.300-.5v-.5l-1-2.300c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.100-.9.400a3.700 3.700 0 0 0-1.200 2.800c0 1.600 1.200 3.200 1.300 3.400.2.200 2.300 3.500 5.500 4.900.8.300 1.400.5 1.900.7.800.2 1.500.2 2 .1.600-.1 1.900-.8 2.200-1.500s.3-1.400.2-1.500-.3-.2-.6-.4Z"/></svg></span>
+            <span class="cwa__text"><small>أسرع طريقة للتواصل</small><strong>واتساب</strong><span class="cwa__num" dir="ltr" id="waNumber"></span></span>
+            <svg class="arw" viewBox="0 0 12 12" aria-hidden="true"><path d="M10 10 2 2M2 9V2h7"/></svg>
+          </a>
+          <ul class="contact__list" id="contactList"></ul>
+          <div class="cbranch">
+            <p class="cbranch__title"><span>الوكيل الحصري في ليبيا</span>شركة قصيبات</p>
+            <ul>
+              <li>
+                <small>بنغازي</small>
+                <span>قنفودة — بجوار الحظيرة الجمركية</span>
+                <a href="https://wa.me/218917853040?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%81%D9%84%D8%A7%D8%AA%D8%B1%20D-FIL." target="_blank" rel="noopener" dir="ltr">+218 91 785 3040</a>
+              </li>
+              <li>
+                <small>طرابلس</small>
+                <span>الفلاح — بجوار المدينة الرياضية</span>
+                <a href="https://wa.me/218910562673?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%81%D9%84%D8%A7%D8%AA%D8%B1%20D-FIL." target="_blank" rel="noopener" dir="ltr">+218 91 056 2673</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <form class="cform" id="contactForm" novalidate data-in>
+          <p class="cform__title">أرسل طلبك</p>
+          <div class="form__grid">
+            <label><span>الاسم</span><input name="name" autocomplete="name" required></label>
+            <label><span>رقم الهاتف</span><input name="phone" type="tel" dir="ltr" autocomplete="tel" required></label>
+            <label class="form__wide"><span>المدينة</span><input name="city" autocomplete="address-level2"></label>
+            <label class="form__wide"><span>رسالتك</span><textarea name="message" rows="3" placeholder="الأسعار، التوزيع، أو رقم القطعة التي تبحث عنها"></textarea></label>
+          </div>
+          <p class="form__msg" id="formMsg" role="status"></p>
+          <div class="cform__foot">
+            <button class="pill pill--solid" type="submit">إرسال عبر واتساب <svg class="arw" viewBox="0 0 12 12" aria-hidden="true"><path d="M10 10 2 2M2 9V2h7"/></svg></button>
+            <p class="form__note">بالإرسال، أنت توافق على <button type="button" data-privacy>سياسة الخصوصية</button>.</p>
+          </div>
+        </form>
+      </div>
+      <div class="contact__logo" id="logoStage"><canvas id="logo3d" aria-hidden="true"></canvas></div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="foot__grid">
+      <div class="foot__intro">
+        <p class="foot__tag">فلاتر هواء للشاحنات —<br>أداء تثق به.</p>
+        <a class="pill" href="#contact">تواصل معنا <svg class="arw" viewBox="0 0 12 12" aria-hidden="true"><path d="M10 10 2 2M2 9V2h7"/></svg></a>
+      </div>
+      <nav class="foot__col" aria-label="روابط الموقع">
+        <p class="label">الموقع</p>
+        <a href="#about">من نحن</a>
+        <a href="#why">لماذا D-FIL</a>
+        <a href="#products">المنتجات</a>
+        <a href="#uses">الاستخدام والتوافق</a>
+        <a href="#values">قيمنا</a>
+      </nav>
+      <div class="foot__col">
+        <p class="label">تواصل</p>
+        <a href="#contact">طلب عرض سعر</a>
+        <a href="#contact">كن موزعًا</a>
+        <a href="#dealers">الوكلاء</a>
+        <ul class="foot__contact" id="footContact"></ul>
+      </div>
+    </div>
+    <div class="foot__bar">
+      <p>© <span id="year">2026</span> D-FIL. جميع الحقوق محفوظة. صُنع في مصر · <span dir="ltr">ISO 9001:2015</span></p>
+      <button type="button" data-privacy>سياسة الخصوصية</button>
+      <a href="#home">العودة للأعلى ↑</a>
+    </div>
+  </footer>
+
+  <a class="wa-float" data-wa="مرحبًا، أود الاستفسار عن فلاتر D-FIL." target="_blank" rel="noopener" aria-label="تواصل عبر واتساب"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.200 19.600L3 29l6.600-1.700A13 13 0 1 0 16 3Zm0 23.600c-2 0-4-.6-5.700-1.600l-.4-.2-3.900 1 1-3.800-.3-.4A10.600 10.600 0 1 1 16 26.600Zm5.800-7.900c-.3-.2-1.900-.9-2.200-1s-.5-.2-.7.200-.8 1-1 1.200-.4.200-.7.100a8.700 8.700 0 0 1-2.600-1.600 9.700 9.700 0 0 1-1.800-2.200c-.2-.3 0-.5.100-.7l.5-.6.300-.5v-.5l-1-2.300c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.100-.9.400a3.700 3.700 0 0 0-1.200 2.800c0 1.600 1.200 3.200 1.300 3.400.2.200 2.300 3.500 5.500 4.900.8.300 1.400.5 1.900.7.800.2 1.500.2 2 .1.600-.1 1.900-.8 2.200-1.500s.3-1.400.2-1.500-.3-.2-.6-.4Z"/></svg></a>
+
+  <dialog class="privacy" id="privacy" aria-labelledby="privacyTitle">
+    <h2 id="privacyTitle">سياسة الخصوصية</h2>
+    <p>عند استخدام نموذج التواصل، تُجهَّز بياناتك في رسالة واتساب، ولا تصلنا إلا إذا ضغطت إرسال بنفسك داخل واتساب. نستخدم هذه البيانات للرد على طلبك فقط، ولا نبيعها لأي طرف آخر.</p>
+    <form method="dialog"><button class="pill">حسنًا</button></form>
+  </dialog>
+
+  <script src="site-config.js"></script>
+  <script src="assets/main.js" defer></script>
+</body>
+</html>

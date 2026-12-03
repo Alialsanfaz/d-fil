@@ -1,0 +1,9 @@
+# Cloudflare response headers (read by both Workers static assets and Pages)
+
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+
+# Font files never change, so browsers can keep them for a year
+/assets/fonts/*
+  Cache-Control: public, max-age=31536000, immutable

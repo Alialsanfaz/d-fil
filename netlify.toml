@@ -1,0 +1,10 @@
+﻿# The site ships prebuilt (assets/main.js, assets/scene.js), so Netlify only publishes the files
+[build]
+  publish = "."
+  command = ""
+
+# Font files never change, so browsers can keep them for a year
+[[headers]]
+  for = "/assets/fonts/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
